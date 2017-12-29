@@ -1,5 +1,5 @@
 ### Welcome to the scrapy-corenlp wiki! 
-## **Forked**.
+## **Forked from vu3jej **.
 
 12/29/2017 NLTK 3.2.5 deprecated the Stanford components. References to replacement functionality needs investigation of the origin of the new code (architecture, design, implementation, accuracy, coverage, timings.).
 
